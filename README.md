@@ -1,46 +1,94 @@
-# Getting Started with Create React App
+# 🚀 React + TypeScript Checkpoint
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a simple React application built with TypeScript as part of a GOMYCODE checkpoint.  
+The objective was to convert basic JavaScript components into TypeScript and write clean, well-commented code.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📁 Project Structure
 
-### `npm start`
+react-ts-checkpoint/
+├── public/
+├── src/
+│ ├── components/
+│ │ ├── Greeting.tsx
+│ │ ├── Greeting.css
+│ │ ├── Counter.tsx
+│ │ └── Counter.css
+│ ├── types/
+│ │ └── index.d.ts
+│ ├── App.tsx
+│ ├── App.css
+│ └── index.tsx
+├── package.json
+├── tsconfig.json
+└── README.md
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
 
-### `npm test`
+## 🧠 What I Learned
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Using **TypeScript with React**
+- Typing **functional components** with `React.FC`
+- Typing **class components** with `Component<Props, State>`
+- Defining **global types** in `index.d.ts`
+- Writing **modular CSS**
+- Structuring a React app in a clean way
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🧩 Components
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🔹 Greeting (Functional Component)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Accepts a `name` prop (`string`)
+- Returns a simple greeting message
 
-### `npm run eject`
+```tsx
+interface GreetingProps {
+  name: string;
+}
+🔹 Counter (Class Component)
+Has a local count state (number)
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Increments the counter on button click
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+ts
+Copy
+Edit
+interface CounterState {
+  count: number;
+}
+🖼️ Preview
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+▶️ How to Run
+Clone the repository
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+bash
+Copy
+Edit
+git clone https://github.com/aceflaatiri-dev/react-ts-checkpoint.git
+cd react-ts-checkpoint
+Install dependencies
 
-## Learn More
+bash
+Copy
+Edit
+npm install
+Run the app
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+bash
+Copy
+Edit
+npm start
+The app will open at http://localhost:3000
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+🧪 Bonus
+✅ Fully typed props and state
+
+✅ Clear file/folder structure
+
+✅ Custom CSS for each component
+
+✅ Global types defined in src/types/index.d.ts
+
