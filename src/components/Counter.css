@@ -1,0 +1,23 @@
+
+.counter {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.counter p {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.counter button {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+.counter button:hover {
+  background-color: #059669;
+}
